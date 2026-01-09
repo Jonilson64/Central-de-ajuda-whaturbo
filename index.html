@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>
+        Central de Ajuda - [Company Name]
+    </title>
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Central de Ajuda"/>
+    <link rel="icon" type="image/svg+xml" href="https://whaturbo.com.br"/>
+    <link rel="icon" type="image/png" sizes="32x32" href="https://whaturbo.com.br">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://whaturbo.com.br">    
+        
+    <meta property="og:image" content="https://whaturbo.com.br"/>
+    <meta property="og:url" content="https://whaturbo.com.br/docs/">
+    <meta property="og:title" content="Central de Ajuda - [Company Name]" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="Central de Ajuda"/>
+    
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:site" content=""/>
+    <meta name="twitter:title" content="Central de Ajuda - [Company Name]" />
+    <meta name="twitter:description" content="Central de Ajuda" />
+    <meta name="twitter:image" content="https://whaturbo.com.br"/>
+
+    <link rel="canonical" href="https://whaturbo.com.br/docs/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin=""/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&subset=latin&display=swap"
+          rel="stylesheet"/>
+    
+    <link rel="preload" href="https://whaturbo.com.br/docs/_lib/index.css" as="style">
+    <link rel="stylesheet" href="https://whaturbo.com.br/docs/_lib/index.css"/>
+    <style>
+        :root {
+            color-scheme: light dark;
+        }
+        html {
+            scroll-padding-top: 120px;
+            visibility: hidden;
+            opacity: 0;
+        }
+    </style>
+    <script>
+        function getInitialTheme() {
+            const savedTheme = localStorage.getItem('theme') || 'system';
+            if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme;
+            return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        const theme = getInitialTheme();
+        document.documentElement.classList.add('theme-' + theme);
+    </script>
+    
+</head>
+<body>
+
+<div id="root">
+    <sl-drawer id="menu-drawer" label="Documentation" class="drawer__control" placement="top">
+        <div class="body__drawer">
+            <div class="items">
+                
+                    
+                        <sl-button 
+                            class="nav_button  current " 
+                            size="medium" 
+                            href="/docs/"
+                        >
+                            Documentation
+                        </sl-button>
+                         
+                
+            </div>
+            <sl-divider class="divider__drawer"></sl-divider>
+            <nav class="tree">
+                <div class="scroll-panel">
+                    
+                        
+                            
+                            
+                            
+                                <sl-tree class="tree__with_lines" selection="leaf">
+                                    
+                                
+                                    
+                                        <sl-tree-item 
+                                            id="tE_NP9JT-BpXOd3QIY_kW" 
+                                            style="--indent-level: 0"
+                                             selected 
+                                            class="leaf"
+                                        >
+                                            <a href="/docs/">Central de Ajuda</a>
+                                        </sl-tree-item>                                        
+                                    
+                                
+                            
+                                </sl-tree>
+                            
+                        
+                        
+                </div>
+            </nav>
+        </div>
+    </sl-drawer>
+
+    <div class="body__wrapper">
+        <div class="nav__container">
+            <nav>
+                <div class="border-box"></div>
+                <div class="logo">
+                    
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L8 2.207l6.646 6.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293z"/>
+  <path d="m8 3.293 6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293z"/>
+</svg>
+
+                        </div>
+                    
+                    <div>
+                        
+                            <span class="line-clamp-1">[Company Name]</span>
+                        
+                    </div>
+                </div>
+                <div class="items">
+                    <div class="container">
+                        
+                            
+                                <sl-button 
+                                    class="nav_button  current " 
+                                    size="medium" 
+                                    href="/docs/"
+                                >
+                                    Documentation
+                                </sl-button>
+                                                    
+                        
+                    </div>
+                </div>
+                <div class="search">
+                    <div>
+                        <sl-button id="search-button" class="search_button">
+                            <sl-icon slot="prefix" name="search"></sl-icon>
+                            Search
+                            <div slot="suffix">
+                                <div class="button__prefix-wrapper">
+                                    <div class="button__prefix-container">
+                                        <sl-icon name="command"></sl-icon>
+                                        <span class="font-w-semibold">K</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </sl-button>
+                    </div>
+                    <div>
+                        <sl-dropdown id="theme-selector" hoist>
+                            <sl-button slot="trigger" class="nav_button">
+                                <sl-icon id="theme-selector-icon" slot="prefix" name="sun"></sl-icon>
+                            </sl-button>
+                            <sl-menu id="theme-selector-menu">
+                                <sl-menu-item type="checkbox" value="light">Light</sl-menu-item>
+                                <sl-menu-item type="checkbox" value="dark">Dark</sl-menu-item>
+                                <sl-menu-item type="checkbox" value="system">System</sl-menu-item>
+                            </sl-menu>
+                        </sl-dropdown>
+                    </div>
+                    <div class="menu">
+                        <sl-button id="menu-open-trigger" class="nav_button" outline>
+                            <sl-icon slot="prefix" name="list"></sl-icon>
+                        </sl-button>
+                    </div>
+                </div>
+            </nav>    
+        </div>
+        <div class="content__container">
+            <aside class="tree">
+                <nav id="nav-tree" class="tree">
+                    
+                        
+                            
+                            
+                            
+                                <sl-tree class="tree__with_lines" selection="leaf">
+                                    
+                                
+                                    
+                                        <sl-tree-item 
+                                            id="tE_NP9JT-BpXOd3QIY_kW" 
+                                            style="--indent-level: 0"
+                                             selected 
+                                            class="leaf"
+                                        >
+                                            <a href="/docs/">Central de Ajuda</a>
+                                        </sl-tree-item>                                        
+                                    
+                                
+                            
+                                </sl-tree>
+                            
+                        
+                        
+                </nav>
+                <nav id="white-label-container" class="menu">
+                    <a class="white-label" href="https://tiledocs.com" target="_blank">
+                        <div class="card-container">
+                            <div class="icon-section">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-pencil-square" viewBox="0 0 16 16">
+                                    <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+                                    <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5z"/>
+                                </svg>
+                            </div>
+                            <div class="title-section">
+                                <sl-tooltip hoist style="--max-width: 30ch;" placement="top-start" content="This documentation site was created using TileDocs, a fast and user-friendly editor for building and hosting documentation projects.">
+                                    <span>Made with TileDocs</span>
+                                <sl-tooltip>
+                            </div>
+                        </div>
+                    </a>
+                </nav>
+            </aside>
+            
+            <article>
+                <main>
+                    <div class="content">
+                        <p dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Esta Central de Ajuda contém a documentação técnica para consulta e orientação sobre as funcionalidades da plataforma.</span></p><p dir="ltr" style="text-align: start;"><br></p><p dir="ltr" style="text-align: start;"></p><div class="image-box-wrapper left-aligned"><div class="image-box" style="width: 50%;"><img src="https://ajuda.zdg.com.br/~gitbook/image?url=https%3A%2F%2F3541975055-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FM5B652UsmGn3Q7h9Du1t%252Fuploads%252F13ilbcq2KK1U18YgjCdW%252FZ-PRO_ROXO_HORI.png%3Falt%3Dmedia%26token%3D5beab9e6-51bf-4daf-8b7b-9e7c75f7bbb2&amp;width=768&amp;dpr=4&amp;quality=100&amp;sign=325718d&amp;sv=2" style="width: 100%; border-radius: var(--sl-border-radius-small);"></div></div><p></p><p dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">O Z-PRO é um sistema de atendimento e automação projetada para centralizar a comunicação de múltiplos canais, com foco principal no WhatsApp. A solução é oferecida no modelo White Label, o que significa que agências, empresas de software ou empreendedores podem customizar a plataforma com sua própria marca, logo e cores para revendê-la a seus clientes como um serviço próprio (SAAS). O sistema é instalado em um servidor do próprio, garantindo maior controle sobre o ambiente e os dados.</span></p><p dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Suas funcionalidades principais incluem a gestão de múltiplos atendentes e a criação de chatbots para automação de conversas. A plataforma se destaca por sua flexibilidade, suportando tanto a API Oficial do WhatsApp quanto APIs não oficiais (via QR Code), além de integrar com outros canais como Instagram, Facebook Messenger e Telegram. O Z-PRO também oferece uma ampla gama de integrações com ferramentas de inteligência artificial, como ChatGPT e Gemini, e plataformas de automação como N8N e Typebot.</span></p><h3 id="como-encontrar-as-informacoes" dir="ltr" style="text-align: start;"><a href="https://ajuda.zdg.com.br/#como-encontrar-as-informacoes"></a><br><span style="white-space: pre-wrap;">Como Encontrar as Informações</span></h3><p dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Existem duas formas de localizar o conteúdo:</span></p><h3 id="barra-de-busca" dir="ltr" style="text-align: start;"><a href="https://ajuda.zdg.com.br/#barra-de-busca"></a><br><span style="white-space: pre-wrap;">Barra de Busca</span></h3><p dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Para uma resposta rápida, utilize a barra de busca no topo direito da página. Pesquise por termos relacionados à sua dúvida, como:</span></p><ul><li value="1"><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">Conectar canal</span></code></li><li value="2"><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">Chatbot</span></code></li><li value="3"><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">Whitelabel</span></code></li></ul><h3 id="navegacao-por-categorias" dir="ltr" style="text-align: start;"><a href="https://ajuda.zdg.com.br/#navegacao-por-categorias"></a><br><span style="white-space: pre-wrap;">Navegação por Categorias</span></h3><p dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Para explorar sobre uma área específica, navegue pelas categorias temáticas na barra esquerda. Elas estão organizadas por função para guiar o usuário.</span></p>
+                    </div>
+                </main>
+                <div class="footer">
+                    <div class="content">
+                        <div class="date">
+                            <div>Jan 9, 2026</div>
+                        </div>
+                         <div></div> 
+                         <div></div> 
+                    </div>
+                </div>
+            </article>
+            <aside class="toc">
+                <nav class="toc">
+                    
+                    <div class="title">
+                        <sl-icon class="icon" name="list-nested"></sl-icon>
+                        <div>
+                            On this page
+                        </div>
+                    </div>
+                    <div id="toc-list" class="list">
+                        
+                            
+                                <div class="heading-3 line-clamp-2">
+                                    <a href="/docs/#como-encontrar-as-informacoes">Como Encontrar as Informações</a>
+                                </div>
+                                
+                        
+                            
+                                <div class="heading-3 line-clamp-2">
+                                    <a href="/docs/#barra-de-busca">Barra de Busca</a>
+                                </div>
+                                
+                        
+                            
+                                <div class="heading-3 line-clamp-2">
+                                    <a href="/docs/#navegacao-por-categorias">Navegação por Categorias</a>
+                                </div>
+                                
+                        
+                    </div>
+                    
+                </nav>
+            </aside>
+        </div>
+        <footer>
+            <div class="stack__column stack__gap-4 stack__center">
+                
+                <div class="stack__row stack__center">
+                    <span><span>Year &copy; Company Name</span></span>
+                </div>
+            </div>
+        </footer>
+    </div>
+</div>
+<sl-dialog id="search-dialog" class="dialog_control dialog__search">
+    <div slot="label">
+        <p>Search</p>
+    </div>
+    <div class="pane stack__column stack__gap-4">
+        <div>
+            <sl-input
+                id="search-input"
+                type="text"
+                size="small"
+                autocomplete="off"
+                autofocus
+                clearable
+                placeholder="Type text you want to search..."
+            >
+            </sl-input>
+        </div>
+        <div id="search-result" class="stack__column stack__gap-4 search-result">
+        </div>
+        <div id="search-footer" class="footer"></div>
+    </div>
+</sl-dialog>
+<script type="module" src="https://whaturbo.com.br/docs/_lib/index.js" data-shoelace="https://whaturbo.com.br/docs/_lib"></script>
+<script type="module">
+    import {initPage, initTheme, initSearch, initToc} from 'https://whaturbo.com.br/docs/_lib/init.js';
+    import {preInitTree} from 'https://whaturbo.com.br/docs/_lib/pre.js';
+    preInitTree();
+    await initPage();
+    await initTheme('system');
+    await initSearch('https://whaturbo.com.br/docs', '1767937107393');
+    document.documentElement.style.visibility = 'visible';
+    document.documentElement.style.opacity = '1';
+    initToc();
+</script>
+
+</body>
+</html>

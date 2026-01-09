@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://whaturbo.com.br/docs/sitemap_index.xml
